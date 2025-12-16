@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-15T18:41:52 IST" name="Suite" finished-at="2025-12-15T18:43:04 IST" duration-ms="72297">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_Account_RegistrationTest.verify_account_registration()[pri:0, instance:TestCases.TC001_Account_RegistrationTest@1a6c1270]" name="verify_account_registration" class="TestCases.TC001_Account_RegistrationTest"/>
+        <method signature="TC002_LoginTest.verify_Login()[pri:0, instance:TestCases.TC002_LoginTest@421bba99]" name="verify_Login" class="TestCases.TC002_LoginTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC002_LoginTest.verify_Login()[pri:0, instance:TestCases.TC002_LoginTest@421bba99]" name="verify_Login" class="TestCases.TC002_LoginTest"/>
+      </group> <!-- Sanity -->
+      <group name="DataDriven">
+        <method signature="TC003_LoginDDT.verify_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" name="verify_LoginDDT" class="TestCases.TC003_LoginDDT"/>
+      </group> <!-- DataDriven -->
+      <group name="Regression">
+        <method signature="TC001_Account_RegistrationTest.verify_account_registration()[pri:0, instance:TestCases.TC001_Account_RegistrationTest@1a6c1270]" name="verify_account_registration" class="TestCases.TC001_Account_RegistrationTest"/>
+        <method signature="TC002_LoginTest.verify_Login()[pri:0, instance:TestCases.TC002_LoginTest@421bba99]" name="verify_Login" class="TestCases.TC002_LoginTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2025-12-15T18:41:52 IST" name="Test" finished-at="2025-12-15T18:43:04 IST" duration-ms="72297">
+      <class name="TestCases.TC003_LoginDDT">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" started-at="2025-12-15T18:42:04 IST" name="setup" finished-at="2025-12-15T18:42:11 IST" duration-ms="6249" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" started-at="2025-12-15T18:42:13 IST" name="verify_LoginDDT" data-provider="LoginTestData" finished-at="2025-12-15T18:42:35 IST" duration-ms="21181" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pavanoltraining@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_LoginDDT -->
+        <test-method signature="verify_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" started-at="2025-12-15T18:42:35 IST" name="verify_LoginDDT" data-provider="LoginTestData" finished-at="2025-12-15T18:42:38 IST" duration-ms="2963" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lakshmi@yahoo.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Laxmi]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_LoginDDT -->
+        <test-method signature="verify_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" started-at="2025-12-15T18:42:38 IST" name="verify_LoginDDT" data-provider="LoginTestData" finished-at="2025-12-15T18:42:40 IST" duration-ms="2178" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[laksh@yahoo.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Lakshmi]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_LoginDDT -->
+        <test-method signature="verify_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" started-at="2025-12-15T18:42:40 IST" name="verify_LoginDDT" data-provider="LoginTestData" finished-at="2025-12-15T18:43:01 IST" duration-ms="21549" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[laks@yahoo.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[xyz]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_LoginDDT -->
+        <test-method signature="verify_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" started-at="2025-12-15T18:43:01 IST" name="verify_LoginDDT" data-provider="LoginTestData" finished-at="2025-12-15T18:43:04 IST" duration-ms="2359" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc123@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_LoginDDT -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.TC003_LoginDDT@5d12a356]" started-at="2025-12-15T18:43:04 IST" name="tearDown" finished-at="2025-12-15T18:43:04 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.TC003_LoginDDT -->
+      <class name="TestCases.TC001_Account_RegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC001_Account_RegistrationTest@1a6c1270]" started-at="2025-12-15T18:41:52 IST" name="setup" finished-at="2025-12-15T18:41:56 IST" duration-ms="4124" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:TestCases.TC001_Account_RegistrationTest@1a6c1270]" started-at="2025-12-15T18:41:56 IST" name="verify_account_registration" finished-at="2025-12-15T18:41:59 IST" duration-ms="2607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.TC001_Account_RegistrationTest@1a6c1270]" started-at="2025-12-15T18:41:59 IST" name="tearDown" finished-at="2025-12-15T18:41:59 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.TC001_Account_RegistrationTest -->
+      <class name="TestCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCases.TC002_LoginTest@421bba99]" started-at="2025-12-15T18:41:59 IST" name="setup" finished-at="2025-12-15T18:42:01 IST" duration-ms="1598" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_Login()[pri:0, instance:TestCases.TC002_LoginTest@421bba99]" started-at="2025-12-15T18:42:01 IST" name="verify_Login" finished-at="2025-12-15T18:42:04 IST" duration-ms="3345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.TC002_LoginTest@421bba99]" started-at="2025-12-15T18:42:04 IST" name="tearDown" finished-at="2025-12-15T18:42:04 IST" duration-ms="264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.TC002_LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
